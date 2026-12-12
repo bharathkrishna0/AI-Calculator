@@ -266,6 +266,3 @@ For issues or questions:
 
 ---
 
-**Built with ⚡ Vite and ⚛️ React**
-
-*Part of the AI-Powered Calculator project by Shuvom Dhar*
