@@ -159,6 +159,4 @@ If you encounter any issues or have questions:
 
 ---
 
-**Made with ❤️ by Shuvom Dhar**
-
 *Transform your hand-drawn math into instant solutions!*
