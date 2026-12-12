@@ -392,6 +392,3 @@ For issues or questions:
 
 ---
 
-**Built with ⚡ FastAPI and 🤖 Google Gemini AI**
-
-*Part of the AI-Powered Calculator project by Shuvom Dhar*
