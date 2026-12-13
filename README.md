@@ -1,4 +1,4 @@
-# AI-Powered Calculator 🎨🧮
+# AI-Powered Calculator 🎨
 
 An intelligent calculator that recognizes hand-drawn mathematical expressions and provides instant solutions. Simply draw your math problems on the canvas, and watch as AI transforms your sketches into accurate calculations.
 
